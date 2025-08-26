@@ -19,15 +19,6 @@ Route::middleware(['auth', 'verified'])->group(function () {
         ->name('admin.update');
 });
 
-Route::get('/about', function () {
-    return view('about');
-})->name('about');
-
-
-
-
-
-
 Route::prefix('admin')->group(function () {
     Route::get('/', [AdminController::class, 'index'])->name('admin.index');
     Route::get('/{id}/edit', [AdminController::class, 'edit'])->name('admin.edit');
