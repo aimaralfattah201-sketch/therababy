@@ -83,7 +83,7 @@ html, body {
 
     <!-- Register & Login (Desktop) -->
     <div class="hidden md:flex items-center gap-4">
-      <a href="login"
+      <a href="{{route('login')}}"
         class="border border-indigo-600 text-indigo-600 py-2 px-5 rounded-lg hover:bg-indigo-600 hover:text-white transition duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
         Login dan Register
       </a>
